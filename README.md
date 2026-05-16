@@ -1,0 +1,2 @@
+# SafeNetKidsApk
+Privacidade
